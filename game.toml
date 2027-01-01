@@ -1,0 +1,6 @@
+title = "David, the Barbarian"
+author = "Javier Peletier"
+version = "0.1"
+description = "David sale a rescatar a su hermano Santiker del castillo del mago Sorloth."
+exec = "game"
+icon = "icon.png"
